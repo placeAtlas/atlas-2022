@@ -10,6 +10,7 @@
 		"postcss": "^8.5.25",
 		"all-contributors-cli": "^7.0.4"
 	},
+
 	"parcel-namer-rewrite": {
 		"rules": {
 			"(.*)\\.(css|woff2?)": "_css/$1{.hash}.$2",
